@@ -1,0 +1,46 @@
+/* Same light palette as the talk slides; all text pairs checked against WCAG 2.2 AA. */
+:root {
+  --pq-bg: #F4F7F7;
+  --pq-surface: #FFFFFF;
+  --pq-ink: #10303A;
+  --pq-muted: #4A626A;
+  --pq-rule: #C9D6D8;
+  --pq-primary: #0E6E6A;
+  --pq-secondary: #1F4E79;
+  --pq-emph: #B3541E;
+  --pq-primary-tint: #E1F0EE;
+  --pq-emph-tint: #FBEDE4;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--pq-bg);
+  color: var(--pq-ink);
+  font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+a {
+  color: var(--pq-secondary);
+}
+
+.pq-card {
+  background: var(--pq-surface);
+  border: 1px solid var(--pq-rule);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+}
+
+.pq-muted {
+  color: var(--pq-muted);
+}
